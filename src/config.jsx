@@ -22,9 +22,17 @@ const config = {
             name: "super_mario",
             url: "https://ut-bucket01.sh1a.qingstor.com/myrom/super_mario.nes",
         },
-        tankedazhan: {
-            name: "tankedazhan",
-            url: "https://ut-bucket01.sh1a.qingstor.com/myrom/tankedazhan.nes",
+        tank1990: {
+            name: "tank1990",
+            url: "https://ut-bucket01.sh1a.qingstor.com/myrom/tank1990.nes",
+        },
+        Destiny_of_an_Emperor1: {
+            name: "Destiny_of_an_Emperor1",
+            url: "https://ut-bucket01.sh1a.qingstor.com/myrom/Destiny_of_an_Emperor1.nes",
+        },
+        Destiny_of_an_Emperor2: {
+            name: "Destiny_of_an_Emperor2",
+            url: "https://ut-bucket01.sh1a.qingstor.com/myrom/Destiny_of_an_Emperor2.nes",
         },
     },
     GOOGLE_ANALYTICS_CODE: import.meta.env.VITE_GOOGLE_ANALYTICS_CODE,
